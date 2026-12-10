@@ -9,8 +9,8 @@ agent時代になって自分しか使わない小物のAndroidアプリをた�
 
 関連ページ
 
-- [[UFASアーキテクチャ]]
-- [[Karino2DIYApp]]
+- [UFASアーキテクチャ](https://karino2.github.io/RandomThoughts/UFASアーキテクチャ)
+- [Karino2DIYApp](https://karino2.github.io/RandomThoughts/Karino2DIYApp)
 
 ## 長期間のメンテナンスが簡単なようにしたい
 
@@ -62,7 +62,7 @@ DRYの正反対だが、気にしない。
 
 インストール周りはもうちょっと改善してもいいかもしれないが、レポジトリを増やした時に行う作業は最小にしておく。
 
-その流れで、バージョン番号は数字の連番で日付とか入れない。0.1とかにもしないで1で。この辺は[[Karino2DIYApp]]で決めた。
+その流れで、バージョン番号は数字の連番で日付とか入れない。0.1とかにもしないで1で。この辺は[Karino2DIYApp](https://karino2.github.io/RandomThoughts/Karino2DIYApp)で決めた。
 
 ## なるべくSAFでデータは保存し、data下の保存は最小限にする
 
@@ -70,7 +70,7 @@ DRYの正反対だが、気にしない。
 端末ごとの設定などをprofileに保存する事はあるが、
 exportでは無く最初からSAFで保存するように心がけている。
 
-この辺はエージェント以前から[[UFASアーキテクチャ]]と名前をつけて進めていた事だが、エージェント時代にDIY度があがって
+この辺はエージェント以前から[UFASアーキテクチャ](https://karino2.github.io/RandomThoughts/UFASアーキテクチャ)と名前をつけて進めていた事だが、エージェント時代にDIY度があがって
 
 ## なるべくライブラリは使わず、Viewで作る
 
